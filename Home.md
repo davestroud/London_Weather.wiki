@@ -3,3 +3,7 @@ Time-series analysis is a battle on multiple fronts by definition. One has to de
 
 y = level + trend + seasonality + noise
 However, the relationships between these factors can be realized in many, and sometimes quite complex, ways. It is easy to over-fit noise, and the window for accurate prediction can be quite small (think of funnel-shaped confidence intervals).
+
+Prophet's Website
+https://facebook.github.io/prophet/
+
